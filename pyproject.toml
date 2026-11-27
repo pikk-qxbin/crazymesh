@@ -1,0 +1,14 @@
+[project]
+name = "crazymesh"
+version = "0.1.0"
+description = "CrazyMesh multi-letter crazy mode combiner for Infinity Blip"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+crazymesh = "crazymesh.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
